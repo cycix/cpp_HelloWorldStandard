@@ -1,6 +1,6 @@
 
 # CMake 빌드 폴더
 build/
-
+.kate-swp
 # KDevelop 사용자 설정
 .kdev4/
