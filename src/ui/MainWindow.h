@@ -1,19 +1,19 @@
 
-#ifndef MAINWINDOW_H
-#define MAINWINDOW_H
+#ifndef MainWindow_hGuard
+#define MainWindow_hGuard
 
 #include <gtkmm.h>				// GTKmm 라이브러리 헤더 파일
 #include "../core/HelloWorld.h"	// HelloWorld 기능 클래스 헤더 파일
 
 // 메인 윈도우 클래스
 // Gtk::Window를 상속받아 GTK 메인 윈도우 기능을 사용
-class MainWindow : public Gtk::Window
+class clsWndMain : public Gtk::Window
 {
 public:
 	// 생성자
 	// explicit: 컴파일러의 암시적 형 변환에 의한 객체 생성을 방지
 	// app: GTK 애플리케이션 객체를 참조 형태로 전달받음
-	explicit MainWindow(
+	explicit clsWndMain(
 		const Glib::RefPtr<Gtk::Application>& app
 	);
 
