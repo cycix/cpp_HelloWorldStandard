@@ -1,17 +1,17 @@
 
-#ifndef HELLOWORLD_H
-#define HELLOWORLD_H
+#ifndef HelloWord_hGuard
+#define HelloWord_hGuard
 
 #include <gtkmm.h>  // GTKmm 라이브러리 헤더 파일
 
 // HelloWorld 기능 클래스
 // 메시지 대화상자 표시 기능을 담당
-class HelloWorld
+class clsHelloWorld
 {
 public:
     // 생성자
     // HelloWorld 객체가 생성될 때 호출
-    HelloWorld();
+    clsHelloWorld();
 
     // 메시지 팝업 표시 함수
     // parent: 메시지 대화상자의 부모 윈도우
@@ -19,4 +19,4 @@ public:
     void showMessage(Gtk::Window& parent);
 };
 
-#endif // HELLOWORLD_H
+#endif

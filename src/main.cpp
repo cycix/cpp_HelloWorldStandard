@@ -15,9 +15,9 @@ int main(int argc, char* argv[])
         "com.example.helloworld"
     );
 
-    // 메인 윈도우 객체 생성
+    // 메인윈도우 클래스, 객체 생성
     // 생성된 GTK 애플리케이션 객체를 MainWindow에 전달
-    MainWindow window(app);
+    clsWndMain window(app);
 
     // 애플리케이션 실행
     // 메인 윈도우를 표시하고 이벤트 처리 루프 시작

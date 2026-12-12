@@ -40,7 +40,7 @@ private:
 	// 기능 클래스
 	// HelloWorld 클래스의 객체
 	// 버튼 클릭 시 메시지 창을 표시하는 기능을 담당
-	HelloWorld helloWorld;
+	clsHelloWorld helloWorld;
 
 	void onButtonClick();// 클릭 버튼 누르면 호출
 	void onButtonExit();// 종료 버튼 누르면 호출
